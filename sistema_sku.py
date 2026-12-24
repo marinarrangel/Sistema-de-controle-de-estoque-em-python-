@@ -73,11 +73,3 @@ while True:
         break 
     else:
         print('Opção inválida. Tente novamente.')    
-        
-
-
-# inserir um if para somente inserir o valor do produto se ele estiver
-# cadastrado no sistema
-
-# definir uma condicao para especificamente qual produto sera precificado OU
-# mostrar na barra de menu qual produto está sendo precificado
